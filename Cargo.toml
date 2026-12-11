@@ -2,10 +2,11 @@
 name = "savewatch"
 version = "1.0.0"
 edition = "2024"
+license = "MIT"
 
 [dependencies]
-anyhow = "1.0.105"
-clap = { version = "4.6.10", features = ["derive", "env"] }
-globset = "0.4.22"
-jiff = "1.1.1"
+anyhow = "1"
+clap = { version = "4.6", features = ["derive", "env"] }
+globset = "0.4"
+jiff = "1.1"
 notify = "9.0.0"
