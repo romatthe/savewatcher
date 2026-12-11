@@ -1,0 +1,11 @@
+[package]
+name = "savewatch"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.105"
+clap = { version = "4.6.10", features = ["derive", "env"] }
+globset = "0.4.22"
+jiff = "1.1.1"
+notify = "9.0.0"
